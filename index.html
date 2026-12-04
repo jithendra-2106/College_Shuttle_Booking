@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Shuttle Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Shuttle IARE</h1>
+        <p>Book your ride. Travel with ease.</p>
+    </header>
+
+    <main>
+
+        <section class="booking-card">
+
+            <h2>Book Your Seat</h2>
+
+            <label for="route">Select Route</label>
+            <select id="route">
+                <option value="IARE - Miyapur">IARE - Miyapur</option>
+                <option value="IARE - Kukatpally">IARE - Kukatpally</option>
+                <option value="IARE - Secunderabad">IARE - Secunderabad</option>
+            </select>
+
+            <label for="time">Departure Time</label>
+            <select id="time">
+                <option value="9:00 AM">9:00 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+            </select>
+
+            <label for="passenger">Passenger Name</label>
+            <input type="text" id="passenger"
+                   placeholder="Enter your name">
+
+            <button onclick="bookSeat()">Book Seat</button>
+
+            <p id="message"></p>
+
+        </section>
+
+        <section class="summary-card">
+
+            <h2>Booking Summary</h2>
+
+            <p>Route: <span id="summaryRoute">IARE - Miyapur</span></p>
+            <p>Departure: <span id="summaryTime">9:00 AM</span></p>
+            <p>Total Seats: <span id="totalSeats">40</span></p>
+            <p>Booked Seats: <span id="bookedSeats">0</span></p>
+
+            <h3>Remaining Seats:
+                <span id="remainingSeats">40</span>
+            </h3>
+
+        </section>
+
+        <section class="passenger-card">
+
+            <h2>Passenger List</h2>
+
+            <ul id="passengerList">
+                <li>No bookings yet</li>
+            </ul>
+            <button onclick="cancelBooking()" style="background:#dc2626">
+             Cancel Booking
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Campus Shuttle Booking System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
